@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Streamlit config & cache
+.streamlit/
+.streamlit/config.toml
+
+# System files & IDEs
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Credentials / Environment Variables
+.env
+.secrets
+secrets.*
+*token*
+*.log

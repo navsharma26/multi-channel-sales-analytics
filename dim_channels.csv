@@ -1,0 +1,6 @@
+channel_id,channel_name,cost_per_click
+CH001,Direct,0.0
+CH002,Organic Search,0.0
+CH003,Paid Search,1.25
+CH004,Paid Social,0.85
+CH005,Affiliate,0.4

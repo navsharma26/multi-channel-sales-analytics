@@ -1,0 +1,51 @@
+product_id,category,unit_cost,retail_price
+PRD001,Electronics,218.54,393.82
+PRD002,Electronics,379.4,642.9
+PRD003,Electronics,120.21,189.49
+PRD004,Electronics,76.14,135.15
+PRD005,Electronics,320.5,553.36
+PRD006,Electronics,59.26,107.16
+PRD007,Electronics,424.6,675.29
+PRD008,Electronics,131.82,208.69
+PRD009,Electronics,186.91,312.81
+PRD010,Electronics,244.38,393.6
+PRD011,Apparel,52.83,121.16
+PRD012,Apparel,30.45,73.66
+PRD013,Apparel,41.92,112.85
+PRD014,Apparel,23.98,60.16
+PRD015,Apparel,51.47,115.57
+PRD016,Apparel,52.53,121.33
+PRD017,Apparel,14.55,40.97
+PRD018,Apparel,77.59,210.18
+PRD019,Apparel,31.32,71.14
+PRD020,Apparel,57.9,142.62
+PRD021,Home & Kitchen,31.48,57.19
+PRD022,Home & Kitchen,19.64,38.58
+PRD023,Home & Kitchen,49.94,93.56
+PRD024,Home & Kitchen,57.08,104.16
+PRD025,Home & Kitchen,88.81,152.72
+PRD026,Home & Kitchen,145.89,279.22
+PRD027,Home & Kitchen,141.83,277.82
+PRD028,Home & Kitchen,95.72,188.49
+PRD029,Home & Kitchen,26.95,46.43
+PRD030,Home & Kitchen,21.11,37.2
+PRD031,Books,14.72,28.15
+PRD032,Books,25.72,50.01
+PRD033,Books,12.02,24.25
+PRD034,Books,8.52,18.14
+PRD035,Books,6.86,15.2
+PRD036,Books,24.31,45.86
+PRD037,Books,5.14,10.97
+PRD038,Books,22.67,47.52
+PRD039,Books,24.28,44.75
+PRD040,Books,13.96,25.93
+PRD041,Beauty & Health,52.88,120.82
+PRD042,Beauty & Health,25.21,51.07
+PRD043,Beauty & Health,24.17,51.7
+PRD044,Beauty & Health,45.94,105.31
+PRD045,Beauty & Health,54.14,119.57
+PRD046,Beauty & Health,14.22,33.17
+PRD047,Beauty & Health,47.56,107.15
+PRD048,Beauty & Health,48.09,106.72
+PRD049,Beauty & Health,35.18,76.94
+PRD050,Beauty & Health,9.32,19.05

@@ -6,6 +6,9 @@
 [![Matplotlib](https://img.shields.io/badge/Library-Matplotlib-green.svg)](https://matplotlib.org/)
 [![Seaborn](https://img.shields.io/badge/Library-Seaborn-cyan.svg)](https://seaborn.pydata.org/)
 [![PowerBI](https://img.shields.io/badge/Dashboard-Power%20BI-yellow.svg)](https://powerbi.microsoft.com/)
+[![Streamlit](https://img.shields.io/badge/Live-Streamlit%20Dashboard-FF4B4B.svg)](https://multi-channel-sales-analytics-emfaxgvsdchas68dkj82kr.streamlit.app/)
+
+**🔗 Deployed Live Dashboard**: [Interact with the Live Dashboard App](https://multi-channel-sales-analytics-emfaxgvsdchas68dkj82kr.streamlit.app/)
 
 An enterprise-grade, end-to-end analytics platform designed to model, analyze, and visualize customer growth, sales velocity, and unit economics across multi-channel e-commerce acquisition touchpoints.
 
